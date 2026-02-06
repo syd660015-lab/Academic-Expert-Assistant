@@ -1,4 +1,3 @@
-
 import { Lecture } from './types';
 
 export const SYLLABUS: Lecture[] = [

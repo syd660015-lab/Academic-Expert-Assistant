@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { AppView } from './types';
 import { Layout } from './components/Layout';
